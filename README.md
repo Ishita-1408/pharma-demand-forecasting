@@ -5,6 +5,9 @@
 ## 📌 Overview
 
 A time-series machine learning system that forecasts monthly pharmaceutical product demand. The system supports **inventory planning**, reduces **stockouts**, and improves **production scheduling** across multiple regions.
+<img width="959" height="499" alt="image" src="https://github.com/user-attachments/assets/1a290dff-2084-4104-9c39-ab138dd643f8" />
+Live Demo:https://pharma-demand-forecasting-7hdnvwhljza2g5pfm4j6hr.streamlit.app/
+
 
 **Key Results:**
 - Forecasts demand for 8 pharmaceutical products across 5 regions (North, South, East, West, Central)
