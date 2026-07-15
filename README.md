@@ -1,4 +1,4 @@
-# 💊 Pharmaceutical Demand Forecasting System
+# 💊 Pharmaceutical Demand Forecasting & Business Analytics Platform
 
 
 
