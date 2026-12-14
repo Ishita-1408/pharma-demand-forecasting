@@ -1,0 +1,53 @@
+{
+  "splits": {
+    "train": "2022-01-01 to 2023-12-01 (24 months)",
+    "validation": "2024-01-01 to 2024-06-01 (6 months)",
+    "test": "2024-07-01 to 2024-12-01 (6 months)"
+  },
+  "product": {
+    "best_model": "Weighted_Ensemble",
+    "ensemble": {
+      "retain_ensemble": true,
+      "weights": {
+        "Holt_Winters": 0.7447,
+        "Random_Forest": 0.2023,
+        "SARIMAX": 0.053
+      },
+      "best_single_model": "Holt_Winters",
+      "best_single_wape": 3.07,
+      "ensemble_val_wape": 2.965,
+      "ensemble_val_metrics": {
+        "MAE": 36.628,
+        "RMSE": 48.534,
+        "MAPE": 3.089,
+        "sMAPE": 3.086,
+        "WAPE": 2.965,
+        "R2": 0.9883
+      },
+      "reason": "Ensemble WAPE (2.965%) improved over best single model Holt_Winters (3.070%)."
+    }
+  },
+  "regional": {
+    "best_model": "Weighted_Ensemble",
+    "ensemble": {
+      "retain_ensemble": true,
+      "weights": {
+        "Ridge": 0.6091,
+        "Random_Forest": 0.2798,
+        "XGBoost": 0.1111
+      },
+      "best_single_model": "Ridge",
+      "best_single_wape": 7.283,
+      "ensemble_val_wape": 6.845,
+      "ensemble_val_metrics": {
+        "MAE": 16.911,
+        "RMSE": 23.661,
+        "MAPE": 7.084,
+        "sMAPE": 7.014,
+        "WAPE": 6.845,
+        "R2": 0.963
+      },
+      "reason": "Ensemble WAPE (6.845%) improved over best single model Ridge (7.283%)."
+    }
+  }
+}

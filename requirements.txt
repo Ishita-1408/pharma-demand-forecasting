@@ -4,8 +4,13 @@ matplotlib
 seaborn
 statsmodels
 scikit-learn
+xgboost
+lightgbm
+scipy
+joblib
 streamlit
 plotly
 prophet
+pytest
 jupyter
 ipykernel
